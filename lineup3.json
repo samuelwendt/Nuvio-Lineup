@@ -1,0 +1,9 @@
+{
+  "package": "tv.lineup.studio.v3",
+  "version": "3.0",
+  "versionCode": 108170,
+  "abi": "armeabi-v7a",
+  "size": 119080626,
+  "sha256": "b3756dd0a5fe312f85d6116ffff5d824a62cf01203351d52b0df9700f3f6c6b0",
+  "notes": "Lineup 3.0 \u2022 A new Fire TV dashboard with a live guide, network collections, personal library, source checks, search, watch filters and iPhone controls. Separate installation with its own data."
+}
