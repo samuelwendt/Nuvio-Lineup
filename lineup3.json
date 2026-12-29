@@ -1,9 +1,9 @@
 {
   "package": "tv.lineup.studio.v3",
-  "version": "3.7",
-  "versionCode": 108177,
+  "version": "3.8",
+  "versionCode": 108178,
   "abi": "armeabi-v7a",
-  "size": 159393754,
-  "sha256": "28e6d60222b6fcd6d170dd0bdfa919258f267cf218de7245460fe2d79e4126c4",
-  "notes": "Lineup 3.7 starts text subtitles at 75%. Use Settings > Subtitles or press OK during playback. English audio is preferred when labeled. Movie selection checks titles and years, skips ambiguous collections and remembers a recent source when you switch back. Update in place and keep your data. This preview still needs physical Fire TV testing."
+  "size": 159410138,
+  "sha256": "a7bde872509aff2adc0cf9dbc6befd74548e0a238a2a5a6b775165e3d037ed2c",
+  "notes": "3.8 adds a sports guide in Pacific time, three live inputs, team alerts, per-game scores and four saved multiview layouts. Supply compatible live feeds. Subscription apps do not transfer. Series channels now refresh episodes. OK pauses or resumes, Down opens controls. Subtitle settings report the active track. Keep your data. Physical Fire TV tests are pending."
 }
