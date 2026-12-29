@@ -1,9 +1,9 @@
 {
   "package": "tv.lineup.studio.v3",
-  "version": "3.8",
-  "versionCode": 108178,
+  "version": "3.9",
+  "versionCode": 108179,
   "abi": "armeabi-v7a",
-  "size": 159410138,
-  "sha256": "a7bde872509aff2adc0cf9dbc6befd74548e0a238a2a5a6b775165e3d037ed2c",
-  "notes": "3.8 adds a sports guide in Pacific time, three live inputs, team alerts, per-game scores and four saved multiview layouts. Supply compatible live feeds. Subscription apps do not transfer. Series channels now refresh episodes. OK pauses or resumes, Down opens controls. Subtitle settings report the active track. Keep your data. Physical Fire TV tests are pending."
+  "size": 159442906,
+  "sha256": "a394183c050a2a200feaaf4cd42f01844d010050763a231fb8f8db09c95b808f",
+  "notes": "Watch live NBA, NFL, MLB and NHL games from compatible sports add-ons in Lineup. Open Sports > All games or follow any of 124 teams in My teams > Manage teams. Add a trusted manifest in Sports > Sports add-ons. Press Menu on a game for options or Down during playback for other broadcasts. Keep existing playlists and tuners. No media or subscriptions are included. Live availability depends on your source. Physical Fire TV testing is pending."
 }
