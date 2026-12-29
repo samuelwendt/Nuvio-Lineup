@@ -1,3 +1,18 @@
+# Nuvio Lineup 3.0 for Fire TV (pre-release)
+
+**Downloader code [3231508](https://aftv.news/3231508+)** · [Lineup3.apk](https://github.com/samuelwendt/Nuvio-Lineup/releases/download/v3.0/Lineup3.apk) · [Full 3.0 source, notes and checksums](https://github.com/samuelwendt/Nuvio-Lineup/releases/tag/v3.0)
+
+Version 3 adds a customizable Home screen, Live Now, network collections, search filters and a personal library. This unofficial build requires Android API 24 or later and 32-bit ARM support. Physical Fire TV testing is pending.
+
+1. In Downloader, enter **3231508**, select **Go**, then select **Install**. Keep 2.1 installed. Select **Nuvio Lineup 3**.
+2. To try your existing 2.1 player, go to **Settings → Player** and switch **Built-in** to **Lineup 2.1**. Select a familiar title. The 3.0 dashboard can ask 2.1 to open a title or a matching channel. It cannot read 2.1 credentials, history or schedules.
+3. To use the built-in player, select **Settings → Open player**. Set up your authorized sources on the first profile. Version 3 uses separate storage, a separate update feed and a new signing certificate.
+4. Use **Settings → Customize on phone** to change rows and filters. Use **Settings → Channel settings** to import channels.
+
+Use this build on a single-user TV. The dashboard does not enforce the player's profile locks. The app includes curated lists of originals and co-productions. Additional US service catalogs require a personal TMDB read access token. The app includes no movies or episodes.
+
+---
+
 # Nuvio Lineup 2.1 for Fire TV
 
 Unofficial Nuvio One fork for Android-based Fire TV devices. Create 24/7 channels, import channel lists from a phone and check for app updates on your TV.
