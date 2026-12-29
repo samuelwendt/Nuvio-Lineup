@@ -1,9 +1,9 @@
 {
   "package": "tv.lineup.studio.v3",
-  "version": "3.9.1",
-  "versionCode": 108180,
+  "version": "4.0",
+  "versionCode": 108181,
   "abi": "armeabi-v7a",
-  "size": 159442906,
-  "sha256": "90c068f06cd52c7083529f1622f1a88f48ed745df216c8b04cbcc677496bd623",
-  "notes": "College football and men\u2019s college basketball now support sports add-ons. Open Sports \u2192 Live now and choose a matchup. Press Menu on a game for broadcast options. Women\u2019s basketball is removed from the schedule. A broadcast that closes immediately can now switch to another available source or show a retry message. Saved links and team preferences carry over. Live video depends on your provider."
+  "size": 159442978,
+  "sha256": "fbab05fcc127bb17ee61ceadfdb7c8268adc8c0bd35379ce35a80747fc58bffa",
+  "notes": "Open Live TV \u2192 YouTube for seven curated video channels inside Lineup. Up and Down change channels. Left and Right select a video. Press OK to play or pause and Back to return. Availability depends on YouTube and Fire OS. Your existing sports setup and favorites carry over."
 }
