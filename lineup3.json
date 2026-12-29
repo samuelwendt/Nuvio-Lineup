@@ -1,9 +1,9 @@
 {
   "package": "tv.lineup.studio.v3",
-  "version": "3.1",
-  "versionCode": 108171,
+  "version": "3.6",
+  "versionCode": 108176,
   "abi": "armeabi-v7a",
-  "size": 119281408,
-  "sha256": "ed2e20c524082bc484d902fdf2e1aff4f04b72c31f17836f4c6bcfda829257d8",
-  "notes": "Lineup 3.1 adds a searchable TV series index to Networks, with daily checks for new series, network labels and sorting. HBO includes HBO Max. Paramount+ includes a separate Paramount Network credit for Yellowstone. Film selections are still curated. No TMDB key is needed for the index."
+  "size": 159377370,
+  "sha256": "56c238fe8e03016edcdef0c18dff5a0770ea83d2b945bbb2902207afe3be7d15",
+  "notes": "Lineup 3.6 combines the in-app player, half-hour guide, channel surfing, 45 additional schedules, Dropout, network genres and Sports. Open Networks and select Browse all for the full local index. Sports video requires your own compatible playlist or local tuner. YouTube memberships, YouTube TV and NFL+ do not transfer. No media is included. This preview has not been tested on a physical Fire TV. Update in place. Keep your data."
 }
