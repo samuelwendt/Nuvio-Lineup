@@ -1,4 +1,16 @@
-# Nuvio Lineup 3.0 for Fire TV (pre-release)
+# Nuvio Lineup 3.1 for Fire TV (pre-release)
+
+**Already using 3.0?** Open **Settings → App updates → Update now**. Confirm the installation on your TV. Keep your current app and data.
+
+[Direct 3.1 APK](https://github.com/samuelwendt/Nuvio-Lineup/releases/download/v3.1/Lineup3.apk) · [Full 3.1 source, notes and checksums](https://github.com/samuelwendt/Nuvio-Lineup/releases/tag/v3.1)
+
+Networks includes a searchable TVmaze index of 7,439 series. Open a network and select **Search here** to search across pages. Use **All credits** to filter related networks. Find *A Knight of the Seven Kingdoms* under HBO, *Solar Opposites* under Hulu and *Yellowstone* under Paramount+ with its Paramount Network credit. The dashboard checks for newly indexed series on daily launch. The index needs no TMDB token. Credits can be incomplete and do not establish current US streaming rights or playback. Films remain curated. The [TVmaze](https://www.tvmaze.com/api) series index and schedule are adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Installing through Downloader
+
+Code **3231508** installs the original 3.0 build. After installation, use **Settings → App updates** for 3.1. Version 2.1 and its code remain separate.
+
+### Version 3.0 setup
 
 **Downloader code [3231508](https://aftv.news/3231508+)** · [Lineup3.apk](https://github.com/samuelwendt/Nuvio-Lineup/releases/download/v3.0/Lineup3.apk) · [Full 3.0 source, notes and checksums](https://github.com/samuelwendt/Nuvio-Lineup/releases/tag/v3.0)
 
