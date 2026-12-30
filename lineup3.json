@@ -1,9 +1,9 @@
 {
   "package": "tv.lineup.studio.v3",
-  "version": "4.1",
-  "versionCode": 108182,
+  "version": "4.2",
+  "versionCode": 108183,
   "abi": "armeabi-v7a",
-  "size": 159475824,
-  "sha256": "6238e1628654375bb3a705514a12c18fee3016ab991242c4762be46aa4808747",
-  "notes": "Live TV \u2192 YouTube now opens seven scheduled channels in the TV guide. OK joins the program in progress. Menu opens CC, Quality, Start over and Go live. Captions start off. YouTube selects quality automatically. Use the arrows and OK to choose a resolution in YouTube settings. New uploads may have approximate times."
+  "size": 159492208,
+  "sha256": "211feb7c3613300124d2fbf5985aecfec653cd8edbbcb8c0ccdc829869569016",
+  "notes": "Live TV \u2192 True crime opens Crime Junkie, True Crime Tonight, Criminal Psychology and True Crime Stories. Live TV \u2192 U.S. News opens recent national newscasts. Your previous True Crime favorite carries over to True Crime Tonight. Use Menu for captions, quality and Start over."
 }
