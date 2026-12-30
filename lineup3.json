@@ -1,9 +1,9 @@
 {
   "package": "tv.lineup.studio.v3",
-  "version": "4.0",
-  "versionCode": 108181,
+  "version": "4.1",
+  "versionCode": 108182,
   "abi": "armeabi-v7a",
-  "size": 159442978,
-  "sha256": "fbab05fcc127bb17ee61ceadfdb7c8268adc8c0bd35379ce35a80747fc58bffa",
-  "notes": "Open Live TV \u2192 YouTube for seven curated video channels inside Lineup. Up and Down change channels. Left and Right select a video. Press OK to play or pause and Back to return. Availability depends on YouTube and Fire OS. Your existing sports setup and favorites carry over."
+  "size": 159475824,
+  "sha256": "6238e1628654375bb3a705514a12c18fee3016ab991242c4762be46aa4808747",
+  "notes": "Live TV \u2192 YouTube now opens seven scheduled channels in the TV guide. OK joins the program in progress. Menu opens CC, Quality, Start over and Go live. Captions start off. YouTube selects quality automatically. Use the arrows and OK to choose a resolution in YouTube settings. New uploads may have approximate times."
 }
