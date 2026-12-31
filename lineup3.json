@@ -1,9 +1,9 @@
 {
   "package": "tv.lineup.studio.v3",
-  "version": "4.3",
-  "versionCode": 108184,
+  "version": "4.4",
+  "versionCode": 108185,
   "abi": "armeabi-v7a",
-  "size": 159492208,
-  "sha256": "2c9b27beb51ec4d85dd4ddf99c71278008a961ddb12135208485f917cf2eca15",
-  "notes": "Live TV opens the full guide on your last channel. Channels and channel surfing follow channel numbers from low to high. Choose Channels for shortcuts, favorites and channel creation. Under Settings \u2192 Stream providers, you can enable MediaFusion or add a second manifest. TorBox stays first. Premiumize is optional and requires your own account. Keep your existing installation and settings."
+  "size": 159508592,
+  "sha256": "d269208ad0f37831f731d441f81a505fbbaf5c3a275c33dd2ceeda17deae35dc",
+  "notes": "Home follows your selection. Press OK to resume or Menu for details. The guide adds channel marks, program stills and time remaining. Movies and TV Shows have a single Filters menu. Sports puts matchups first. Highlight a game, press Menu, then select Broadcast details to check provider replies. After a failed start, open Broadcast details to see each attempt. Use Left and Right for entries and Up and Down to scroll. Install over your current copy to keep settings."
 }
