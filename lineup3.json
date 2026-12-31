@@ -1,9 +1,9 @@
 {
   "package": "tv.lineup.studio.v3",
-  "version": "4.4",
-  "versionCode": 108185,
+  "version": "4.4.1",
+  "versionCode": 108186,
   "abi": "armeabi-v7a",
   "size": 159508592,
-  "sha256": "d269208ad0f37831f731d441f81a505fbbaf5c3a275c33dd2ceeda17deae35dc",
-  "notes": "Home follows your selection. Press OK to resume or Menu for details. The guide adds channel marks, program stills and time remaining. Movies and TV Shows have a single Filters menu. Sports puts matchups first. Highlight a game, press Menu, then select Broadcast details to check provider replies. After a failed start, open Broadcast details to see each attempt. Use Left and Right for entries and Up and Down to scroll. Install over your current copy to keep settings."
+  "sha256": "5f07b26828441bfffa896e01ccc11e9eccc7179b21b360ba3ed3ac666aeac10a",
+  "notes": "Networks now shows a bright outline around the selected network. The outline follows your remote and returns to the same network when you press Back."
 }
