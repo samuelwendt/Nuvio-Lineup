@@ -1,9 +1,9 @@
 {
   "package": "tv.lineup.studio.v3",
-  "version": "4.2",
-  "versionCode": 108183,
+  "version": "4.3",
+  "versionCode": 108184,
   "abi": "armeabi-v7a",
   "size": 159492208,
-  "sha256": "211feb7c3613300124d2fbf5985aecfec653cd8edbbcb8c0ccdc829869569016",
-  "notes": "Live TV \u2192 True crime opens Crime Junkie, True Crime Tonight, Criminal Psychology and True Crime Stories. Live TV \u2192 U.S. News opens recent national newscasts. Your previous True Crime favorite carries over to True Crime Tonight. Use Menu for captions, quality and Start over."
+  "sha256": "2c9b27beb51ec4d85dd4ddf99c71278008a961ddb12135208485f917cf2eca15",
+  "notes": "Live TV opens the full guide on your last channel. Channels and channel surfing follow channel numbers from low to high. Choose Channels for shortcuts, favorites and channel creation. Under Settings \u2192 Stream providers, you can enable MediaFusion or add a second manifest. TorBox stays first. Premiumize is optional and requires your own account. Keep your existing installation and settings."
 }
