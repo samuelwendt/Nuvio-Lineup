@@ -1,9 +1,9 @@
 {
   "package": "tv.lineup.studio.v3",
-  "version": "4.4.1",
-  "versionCode": 108186,
+  "version": "4.5",
+  "versionCode": 108187,
   "abi": "armeabi-v7a",
   "size": 159508592,
-  "sha256": "5f07b26828441bfffa896e01ccc11e9eccc7179b21b360ba3ed3ac666aeac10a",
-  "notes": "Networks now shows a bright outline around the selected network. The outline follows your remote and returns to the same network when you press Back."
+  "sha256": "0f9ba72a7c40f307111a2877254b0ce4d32e6f8108b0da138a3e5e5faf8e8cb1",
+  "notes": "Press Down and select Next episode at any point in an on-demand series. At the credits, press OK to play now or Back to keep watching. Adjust the 30-second countdown, unmarked episode timing and end-of-episode autoplay under Settings \u2192 Next episode."
 }
